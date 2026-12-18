@@ -28,8 +28,8 @@
 
 - **[Siftly](https://github.com/neferdeveloper/siftly)** · `Kotlin` `Android` · **MIT**  
   Fotoğrafları kaydırarak ayırır; çöp kutusu, düzenleyici ve cihazda çalışan görsel arama sunar. [APK sürümleri](https://github.com/neferdeveloper/siftly/releases)
-- **[Gelir Gider Takip](https://github.com/neferdeveloper/gelir-gider-takip)** · `Flutter` `Dart` · **MIT**  
-  Çevrimdışı gelir-gider takibi, fiş OCR, düzenli ödemeler ve grafik raporları. [APK sürümleri](https://github.com/neferdeveloper/gelir-gider-takip/releases)
+- **[Tally](https://github.com/neferdeveloper/tally)** · `Flutter` `Dart` · **MIT**  
+  Çevrimdışı gelir-gider takibi, fiş OCR, düzenli ödemeler ve grafik raporları. [APK sürümleri](https://github.com/neferdeveloper/tally/releases)
 
 ### 🌐 Tarayıcı
 
