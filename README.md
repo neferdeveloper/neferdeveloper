@@ -49,6 +49,12 @@ gerektirmeyen ve çevrimdışı çalışabilen yazılımlar yazmayı seviyorum. 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+## GitHub Metrikleri
+
+<p align="center">
+  <img src="github-metrics.svg" alt="GitHub metrics" />
+</p>
+
 ## GitHub İstatistikleri
 
 <p align="center">
