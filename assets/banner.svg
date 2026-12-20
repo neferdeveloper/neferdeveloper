@@ -1,41 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Nefer Developer">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="55%" stop-color="#0d1b26"/>
-      <stop offset="100%" stop-color="#0f3d3a"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="24"/>
-    </filter>
-  </defs>
-  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1280" height="320" rx="24" fill="url(#grid)"/>
-  <circle cx="1130" cy="70" r="210" fill="url(#glow1)"/>
-  <circle cx="640" cy="300" r="220" fill="url(#glow2)"/>
-  <g opacity="0.9">
-    <rect x="1010" y="58" width="210" height="132" rx="18" transform="rotate(8 1010 58)" fill="#2dd4bf" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.5"/>
-    <rect x="1074" y="122" width="150" height="98" rx="16" transform="rotate(-7 1074 122)" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
-    <circle cx="1040" cy="86" r="9" fill="#2dd4bf" fill-opacity="0.75"/>
-    <circle cx="1212" cy="230" r="6" fill="#60a5fa" fill-opacity="0.8"/>
-    <circle cx="985" cy="255" r="4" fill="#2dd4bf" fill-opacity="0.6"/>
-  </g>
-  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
-    <text x="72" y="98" fill="#2dd4bf" font-size="17" font-weight="700" letter-spacing="4">AÇIK KAYNAK · YEREL ÖNCELİKLİ</text>
-    <text x="70" y="176" fill="#f8fafc" font-size="72" font-weight="800" letter-spacing="-1">Nefer Developer</text>
-    <text x="72" y="222" fill="#cbd5e1" font-size="23" font-weight="500">Masaüstü, mobil ve web için çevrimdışı çalışan araçlar.</text>
-    <text x="72" y="272" fill="#94a3b8" font-size="18" font-weight="600">Rust · Tauri · Flutter · Kotlin · TypeScript · Python</text>
-    <text x="1208" y="292" fill="#94a3b8" font-size="15" text-anchor="end">github.com/neferdeveloper</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<rect width="100%" height="100%" rx="24" fill="#111521"/>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.25" fill="#617bb0" opacity=".38"/></pattern></defs>
+<g font-family="Arial,sans-serif"><rect x="540" width="640" height="320" fill="url(#grid)"/>
+<g fill="none" stroke="#8fb3ff" stroke-width="2.4"><path opacity="0.4" d="M570 275 C795 350 830 -180 1000 100 S1160 300 1240 20"/>
+<path opacity="0.4153846153846154" d="M570 272 C795 341 830 -171 1000 103 S1160 292 1240 22"/>
+<path opacity="0.4307692307692308" d="M570 269 C795 332 830 -162 1000 106 S1160 284 1240 24"/>
+<path opacity="0.4461538461538462" d="M570 266 C795 323 830 -153 1000 109 S1160 276 1240 26"/>
+<path opacity="0.46153846153846156" d="M570 263 C795 314 830 -144 1000 112 S1160 268 1240 28"/>
+<path opacity="0.47692307692307695" d="M570 260 C795 305 830 -135 1000 115 S1160 260 1240 30"/>
+<path opacity="0.49230769230769234" d="M570 257 C795 296 830 -126 1000 118 S1160 252 1240 32"/>
+<path opacity="0.5076923076923077" d="M570 254 C795 287 830 -117 1000 121 S1160 244 1240 34"/>
+<path opacity="0.5230769230769231" d="M570 251 C795 278 830 -108 1000 124 S1160 236 1240 36"/>
+<path opacity="0.5384615384615385" d="M570 248 C795 269 830 -99 1000 127 S1160 228 1240 38"/>
+<path opacity="0.5538461538461539" d="M570 245 C795 260 830 -90 1000 130 S1160 220 1240 40"/>
+<path opacity="0.5692307692307692" d="M570 242 C795 251 830 -81 1000 133 S1160 212 1240 42"/>
+<path opacity="0.5846153846153846" d="M570 239 C795 242 830 -72 1000 136 S1160 204 1240 44"/>
+<path opacity="0.6000000000000001" d="M570 236 C795 233 830 -63 1000 139 S1160 196 1240 46"/>
+<path opacity="0.6153846153846154" d="M570 233 C795 224 830 -54 1000 142 S1160 188 1240 48"/>
+<path opacity="0.6307692307692307" d="M570 230 C795 215 830 -45 1000 145 S1160 180 1240 50"/>
+<path opacity="0.6461538461538462" d="M570 227 C795 206 830 -36 1000 148 S1160 172 1240 52"/>
+<path opacity="0.6615384615384616" d="M570 224 C795 197 830 -27 1000 151 S1160 164 1240 54"/>
+<path opacity="0.676923076923077" d="M570 221 C795 188 830 -18 1000 154 S1160 156 1240 56"/>
+<path opacity="0.6923076923076923" d="M570 218 C795 179 830 -9 1000 157 S1160 148 1240 58"/>
+<path opacity="0.7076923076923077" d="M570 215 C795 170 830 0 1000 160 S1160 140 1240 60"/>
+<path opacity="0.7230769230769232" d="M570 212 C795 161 830 9 1000 163 S1160 132 1240 62"/>
+<path opacity="0.7384615384615385" d="M570 209 C795 152 830 18 1000 166 S1160 124 1240 64"/>
+<path opacity="0.7538461538461538" d="M570 206 C795 143 830 27 1000 169 S1160 116 1240 66"/>
+<path opacity="0.7692307692307693" d="M570 203 C795 134 830 36 1000 172 S1160 108 1240 68"/>
+<path opacity="0.7846153846153847" d="M570 200 C795 125 830 45 1000 175 S1160 100 1240 70"/>
+<path opacity="0.8" d="M570 197 C795 116 830 54 1000 178 S1160 92 1240 72"/>
+<path opacity="0.8153846153846154" d="M570 194 C795 107 830 63 1000 181 S1160 84 1240 74"/>
+<path opacity="0.8307692307692308" d="M570 191 C795 98 830 72 1000 184 S1160 76 1240 76"/>
+<path opacity="0.8461538461538463" d="M570 188 C795 89 830 81 1000 187 S1160 68 1240 78"/>
+<path opacity="0.8615384615384616" d="M570 185 C795 80 830 90 1000 190 S1160 60 1240 80"/>
+<path opacity="0.8769230769230769" d="M570 182 C795 71 830 99 1000 193 S1160 52 1240 82"/>
+<path opacity="0.8923076923076924" d="M570 179 C795 62 830 108 1000 196 S1160 44 1240 84"/>
+<path opacity="0.9076923076923077" d="M570 176 C795 53 830 117 1000 199 S1160 36 1240 86"/>
+<path opacity="0.9230769230769231" d="M570 173 C795 44 830 126 1000 202 S1160 28 1240 88"/>
+<path opacity="0.9384615384615385" d="M570 170 C795 35 830 135 1000 205 S1160 20 1240 90"/>
+<path opacity="0.9538461538461539" d="M570 167 C795 26 830 144 1000 208 S1160 12 1240 92"/>
+<path opacity="0.9692307692307692" d="M570 164 C795 17 830 153 1000 211 S1160 4 1240 94"/></g>
+<g fill="#96baff" transform="translate(88 77)"><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(0)"/><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(30)"/><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(60)"/><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(90)"/><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(120)"/><rect x="-3" y="-25" width="6" height="50" rx="3" transform="rotate(150)"/></g>
+<text x="134" y="87" font-size="33" fill="#cedaff" font-weight="bold">Ben Nefer.</text>
+<text x="58" y="190" fill="#fafafa" font-size="85" letter-spacing="-4" font-weight="bold">Piksel piksel,</text>
+<text x="58" y="274" fill="#fafafa" font-size="85" letter-spacing="-4" font-weight="bold">satır satır.</text></g></svg>

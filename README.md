@@ -1,41 +1,50 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Nefer Developer" width="100%" />
-</p>
+<a href="https://neferdev.com/"><img src="assets/banner.svg" width="100%" alt="Nefer — Piksel piksel, satır satır." /></a>
 
 <p align="center">
-  <strong>Windows, Android ve Chrome için günlük araçlar geliştiriyorum.</strong><br />
-  Mümkün olduğunda veriyi cihazda tutuyor, temel işleri hesap açmadan yapmayı hedefliyorum.
+  <a href="https://neferdev.com/">Portföy</a>　·　<a href="https://neferdev.com/yazilim">Uygulamaları dene</a>　·　<a href="https://neferdev.com/tasarim">Tasarım arşivi</a>　·　<a href="https://neferdev.com/iletisim">İletişim</a>
 </p>
 
-<p align="center">
-  <a href="#öne-çıkan-projeler">Projeler</a> ·
-  <a href="https://github.com/neferdeveloper?tab=repositories">Tüm depolar</a> ·
-  <a href="#teknoloji">Teknoloji</a> ·
-  <a href="#github-etkinliği">GitHub etkinliği</a>
-</p>
+Windows, Android ve Chrome için günlük araçlar geliştiriyorum. Bir fişi tararken veya galerini düzenlerken verilerinin cihazında kalmasını önemsiyorum. Tasarım tarafında futbol ve basketbol için maç günü grafikleri hazırlıyorum.
 
-## Öne çıkan projeler
+## Öne çıkanlar
 
-### Windows ve masaüstü
+<table><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/drawizz"><img width="100%" src="assets/drawizz.svg" alt="Drawizz"/></a>
+<h3><a href="https://github.com/neferdeveloper/drawizz">Drawizz</a></h3>
+<p>Fikirlerini bağlantılı oklar ve formüllerle tek bir tahtada düzenle.</p>
+<sub>Windows · Android</sub><br/><sub>Tauri · Rust · TypeScript</sub>
+<p><a href="https://github.com/neferdeveloper/drawizz/releases/latest">Son sürüm ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/siftly"><img width="100%" src="assets/siftly.svg" alt="Siftly"/></a>
+<h3><a href="https://github.com/neferdeveloper/siftly">Siftly</a></h3>
+<p>Galerini kaydırarak ayıkla. Fotoğrafları cihazında çalışan görsel aramayla bul.</p>
+<sub>Android</sub><br/><sub>Kotlin · TinyCLIP</sub>
+<p><a href="https://github.com/neferdeveloper/siftly/releases/latest">Son sürüm ↗</a></p>
+</td>
+</tr></table>
 
-- **[Drawizz](https://github.com/neferdeveloper/drawizz)** · `Tauri` `Rust` `TypeScript` · **MIT**  
-  Şekiller, bağlantılı oklar ve formüllerle çizim yapabileceğin yerel bir tahta. Windows ve Android tablet sürümleri var. [Sürümler](https://github.com/neferdeveloper/drawizz/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/drawizz/blob/main/THIRD_PARTY_NOTICES.md)
-- **[OSPDF](https://github.com/neferdeveloper/ospdf)** · `Electron` `Python` `PyMuPDF` · **AGPL-3.0-or-later**  
-  PDF birleştirme, bölme, OCR ve karartma dahil Türkçe belge araçları. [Kurulum ve kaynak arşivi](https://github.com/neferdeveloper/ospdf/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/ospdf/blob/main/THIRD_PARTY_NOTICES.md)
-- **[Artakalan](https://github.com/neferdeveloper/artakalan)** · `C#` `WPF` `Python` · **MIT**  
-  Kaldırılan Windows uygulamalarının kalıntılarını sahiplik kanıtlarıyla gösterir. Uygun dosyalar temizlenmeden önce incelenebilir ve yedeklenebilir. [Sürümler](https://github.com/neferdeveloper/artakalan/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/artakalan/blob/main/THIRD_PARTY_NOTICES.md)
+## Diğer araçlar
 
-### Android
+| Proje | Ne işe yarar? | Sürüm |
+| --- | --- | --- |
+| **[Tally](https://github.com/neferdeveloper/tally)**<br/><sub>Flutter · Dart</sub> | Fişleri tarayıp harcamalarını çevrimdışı takip et. | [İndir ↗](https://github.com/neferdeveloper/tally/releases/latest) |
+| **[OSPDF](https://github.com/neferdeveloper/ospdf)**<br/><sub>Electron · Python</sub> | Belgeleri böl, birleştir ve taranmış sayfalardaki metni tanı. | [İndir ↗](https://github.com/neferdeveloper/ospdf/releases/latest) |
+| **[Artakalan](https://github.com/neferdeveloper/artakalan)**<br/><sub>C# · WPF</sub> | Kaldırdığın Windows uygulamalarının bıraktığı dosyaları incele ve yedekle. | [İndir ↗](https://github.com/neferdeveloper/artakalan/releases/latest) |
+| **[Ekranı Yakala](https://github.com/neferdeveloper/chrome-screenshot-extension)**<br/><sub>JavaScript · Chrome</sub> | Sayfanın tamamını veya çizdiğin alanı PNG, PDF ya da ZIP olarak kaydet. | [İndir ↗](https://github.com/neferdeveloper/chrome-screenshot-extension/releases/latest) |
 
-- **[Siftly](https://github.com/neferdeveloper/siftly)** · `Kotlin` `Android` · **MIT**  
-  Fotoğrafları kaydırarak ayırır; çöp kutusu, düzenleyici ve cihazda çalışan görsel arama sunar. [APK sürümleri](https://github.com/neferdeveloper/siftly/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/siftly/blob/main/THIRD_PARTY_NOTICES.md)
-- **[Tally](https://github.com/neferdeveloper/tally)** · `Flutter` `Dart` · **MIT**  
-  Çevrimdışı gelir-gider takibi, fiş OCR, düzenli ödemeler ve grafik raporları. [APK sürümleri](https://github.com/neferdeveloper/tally/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/tally/blob/main/THIRD_PARTY_NOTICES.md)
+<details>
+<summary>Lisanslar ve üçüncü taraf bildirimleri</summary>
 
-### Tarayıcı
+- [Drawizz](https://github.com/neferdeveloper/drawizz/blob/main/THIRD_PARTY_NOTICES.md) · MIT
+- [Siftly](https://github.com/neferdeveloper/siftly/blob/main/THIRD_PARTY_NOTICES.md) · MIT
+- [Tally](https://github.com/neferdeveloper/tally/blob/main/THIRD_PARTY_NOTICES.md) · MIT
+- [OSPDF](https://github.com/neferdeveloper/ospdf/blob/main/THIRD_PARTY_NOTICES.md) · AGPL-3.0-or-later
+- [Artakalan](https://github.com/neferdeveloper/artakalan/blob/main/THIRD_PARTY_NOTICES.md) · MIT
+- [Ekranı Yakala](https://github.com/neferdeveloper/chrome-screenshot-extension/blob/main/THIRD_PARTY_NOTICES.md) · MIT
 
-- **[Ekran Görüntüsü Aracı](https://github.com/neferdeveloper/chrome-screenshot-extension)** · `JavaScript` `Manifest V3` · **MIT**  
-  Tam sayfa, seçili alan veya serbest çizimle ekran görüntüsü alan Türkçe Chrome uzantısı. PNG, PDF ve ZIP çıktısı verir. [Uzantı sürümleri](https://github.com/neferdeveloper/chrome-screenshot-extension/releases) · [Lisans ve bildirimler](https://github.com/neferdeveloper/chrome-screenshot-extension/blob/main/THIRD_PARTY_NOTICES.md)
+</details>
 
 ## Teknoloji
 
