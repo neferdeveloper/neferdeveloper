@@ -6,33 +6,54 @@
 
 Windows, Android ve Chrome için günlük araçlar geliştiriyorum. Bir fişi tararken veya galerini düzenlerken verilerinin cihazında kalmasını önemsiyorum. Tasarım tarafında futbol ve basketbol için maç günü grafikleri hazırlıyorum.
 
-## Öne çıkanlar
+## Uygulamalar
 
 <table><tr>
 <td width="50%" valign="top">
-<a href="https://github.com/neferdeveloper/drawizz"><img width="100%" src="assets/drawizz.svg" alt="Drawizz"/></a>
+<a href="https://github.com/neferdeveloper/drawizz"><img width="100%" src="assets/kartlar/drawizz.webp" alt="Drawizz"/></a>
 <h3><a href="https://github.com/neferdeveloper/drawizz">Drawizz</a></h3>
-<p>Fikirlerini bağlantılı oklar ve formüllerle tek bir tahtada düzenle.</p>
+<p>Bağlı oklar, gruplar ve formüllerle fikirlerini tek tahtada düzenle.</p>
 <sub>Windows · Android</sub><br/><sub>Tauri · Rust · TypeScript</sub>
 <p><a href="https://github.com/neferdeveloper/drawizz/releases/latest">Son sürüm ↗</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/neferdeveloper/siftly"><img width="100%" src="assets/siftly.svg" alt="Siftly"/></a>
+<a href="https://github.com/neferdeveloper/siftly"><img width="100%" src="assets/kartlar/siftly.webp" alt="Siftly"/></a>
 <h3><a href="https://github.com/neferdeveloper/siftly">Siftly</a></h3>
-<p>Galerini kaydırarak ayıkla. Fotoğrafları cihazında çalışan görsel aramayla bul.</p>
+<p>Galerini kaydırarak ayıkla, fotoğrafları cihazında çalışan aramayla bul.</p>
 <sub>Android</sub><br/><sub>Kotlin · TinyCLIP</sub>
 <p><a href="https://github.com/neferdeveloper/siftly/releases/latest">Son sürüm ↗</a></p>
 </td>
+</tr><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/tally"><img width="100%" src="assets/kartlar/tally.webp" alt="Tally"/></a>
+<h3><a href="https://github.com/neferdeveloper/tally">Tally</a></h3>
+<p>Fişleri tara; bütçeni, taksitlerini ve aboneliklerini çevrimdışı takip et.</p>
+<sub>Android</sub><br/><sub>Flutter · Dart</sub>
+<p><a href="https://github.com/neferdeveloper/tally/releases/latest">Son sürüm ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/ospdf"><img width="100%" src="assets/kartlar/ospdf.webp" alt="OSPDF"/></a>
+<h3><a href="https://github.com/neferdeveloper/ospdf">OSPDF</a></h3>
+<p>Belgeleri böl, birleştir ve taranmış sayfalardaki metni tanı.</p>
+<sub>Windows</sub><br/><sub>Electron · Python</sub>
+<p><a href="https://github.com/neferdeveloper/ospdf/releases/latest">Son sürüm ↗</a></p>
+</td>
+</tr><tr>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/artakalan"><img width="100%" src="assets/kartlar/artakalan.webp" alt="Artakalan"/></a>
+<h3><a href="https://github.com/neferdeveloper/artakalan">Artakalan</a></h3>
+<p>Kaldırdığın uygulamaların bıraktığı dosyaları incele, yedekle, temizle.</p>
+<sub>Windows</sub><br/><sub>C# · WPF · Python</sub>
+<p><a href="https://github.com/neferdeveloper/artakalan/releases/latest">Son sürüm ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/neferdeveloper/chrome-screenshot-extension"><img width="100%" src="assets/kartlar/ekrani-yakala.webp" alt="Ekranı Yakala"/></a>
+<h3><a href="https://github.com/neferdeveloper/chrome-screenshot-extension">Ekranı Yakala</a></h3>
+<p>Sayfanın tamamını veya çizdiğin alanı PNG, PDF ya da ZIP olarak kaydet.</p>
+<sub>Chrome</sub><br/><sub>JavaScript · Manifest V3</sub>
+<p><a href="https://github.com/neferdeveloper/chrome-screenshot-extension/releases/latest">Son sürüm ↗</a></p>
+</td>
 </tr></table>
-
-## Diğer araçlar
-
-| Proje | Ne işe yarar? | Sürüm |
-| --- | --- | --- |
-| **[Tally](https://github.com/neferdeveloper/tally)**<br/><sub>Flutter · Dart</sub> | Fişleri tarayıp harcamalarını çevrimdışı takip et. | [İndir ↗](https://github.com/neferdeveloper/tally/releases/latest) |
-| **[OSPDF](https://github.com/neferdeveloper/ospdf)**<br/><sub>Electron · Python</sub> | Belgeleri böl, birleştir ve taranmış sayfalardaki metni tanı. | [İndir ↗](https://github.com/neferdeveloper/ospdf/releases/latest) |
-| **[Artakalan](https://github.com/neferdeveloper/artakalan)**<br/><sub>C# · WPF</sub> | Kaldırdığın Windows uygulamalarının bıraktığı dosyaları incele ve yedekle. | [İndir ↗](https://github.com/neferdeveloper/artakalan/releases/latest) |
-| **[Ekranı Yakala](https://github.com/neferdeveloper/chrome-screenshot-extension)**<br/><sub>JavaScript · Chrome</sub> | Sayfanın tamamını veya çizdiğin alanı PNG, PDF ya da ZIP olarak kaydet. | [İndir ↗](https://github.com/neferdeveloper/chrome-screenshot-extension/releases/latest) |
 
 <details>
 <summary>Lisanslar ve üçüncü taraf bildirimleri</summary>
